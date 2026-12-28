@@ -103,26 +103,3 @@ body.ch-hero:not(.ch-solid) .nav-right-content a{background:#fff!important;color
 @media(max-width:479px){.ch-info{grid-template-columns:1fr;grid-template-rows:220px;grid-auto-rows:auto}}
 @media(max-width:479px){.logistic-title{font-size:13vw!important;line-height:1.1!important;overflow-wrap:anywhere}}
 @media(max-width:479px){.ch-info>div:nth-of-type(3){background:#ff5d18;color:#fff}.ch-info>div:nth-of-type(4){background:#fff4ee;color:#05011a}.ch-info>div:nth-of-type(3) svg{background:#fff;color:#ff5d18}.ch-info>div:nth-of-type(4) svg{background:#ff5d18;color:#fff}}
-
-@media(min-width:992px){.navbar .container-large.nav .nav-menu{margin:0 auto!important}}
-
-/* Mobile menu (site's own, not Webflow's) */
-.navbar{z-index:1000}
-@media(max-width:991px){
-.navbar .nav-menu:not(.ch-open){display:none!important}
-.navbar .menu{display:block!important;position:relative;z-index:3;cursor:pointer}
-.navbar .nav-menu.ch-open{z-index:2;margin:0!important}
-.navbar .nav-right-content{margin-left:auto!important}
-}
-/* Mobile hero text */
-@media(max-width:767px){
-.ch .ch-body h1{font-size:clamp(34px,10vw,52px)!important;line-height:1.1!important}
-.ch .ch-body{padding-left:28px!important;padding-right:28px!important}
-.ch .ch-body p{font-size:18px!important;line-height:1.55!important}
-.ch .ch-btns a{font-size:17px!important;padding:17px 12px!important}
-}
-/* "Source from China." on one line */
-@media(max-width:767px){
-.ch .ch-body{padding-left:14px!important;padding-right:14px!important}
-.ch .ch-body h1{font-size:min(52px,calc((100vw - 72px)/8.8))!important;letter-spacing:-.02em}
-}
